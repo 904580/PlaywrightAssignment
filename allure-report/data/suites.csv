@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","30202","verify Login Functionality","chromium","2025-12-24","broken","2025-12-24","","Assignment.spec.js","",""

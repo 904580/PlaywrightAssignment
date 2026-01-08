@@ -1,0 +1,103 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e5]:
+      - link "Website for automation practice" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "Website for automation practice" [ref=e9]
+      - list [ref=e12]:
+        - listitem [ref=e13]:
+          - link " Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e15]: 
+            - text: Home
+        - listitem [ref=e16]:
+          - link " Products" [ref=e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=e18]: 
+            - text: Products
+        - listitem [ref=e19]:
+          - link " Cart" [ref=e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=e21]: 
+            - text: Cart
+        - listitem [ref=e22]:
+          - link " Signup / Login" [ref=e23] [cursor=pointer]:
+            - /url: /login
+            - generic [ref=e24]: 
+            - text: Signup / Login
+        - listitem [ref=e25]:
+          - link " Test Cases" [ref=e26] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=e27]: 
+            - text: Test Cases
+        - listitem [ref=e28]:
+          - link " API Testing" [ref=e29] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=e30]: 
+            - text: API Testing
+        - listitem [ref=e31]:
+          - link " Video Tutorials" [ref=e32] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=e33]: 
+            - text: Video Tutorials
+        - listitem [ref=e34]:
+          - link " Contact us" [ref=e35] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=e36]: 
+            - text: Contact us
+  - generic [ref=e39]:
+    - generic [ref=e41]:
+      - heading "Login to your account" [level=2] [ref=e42]
+      - generic [ref=e43]:
+        - textbox "Email Address" [ref=e44]
+        - textbox "Password" [ref=e45]
+        - button "Login" [ref=e46] [cursor=pointer]
+    - heading "OR" [level=2] [ref=e48]
+    - generic [ref=e50]:
+      - heading "New User Signup!" [level=2] [ref=e51]
+      - generic [ref=e52]:
+        - textbox "Name" [ref=e53]: Test
+        - textbox "Email Address" [ref=e54]: jcyrf@gmail.com
+        - paragraph [ref=e55]: Email Address already exist!
+        - button "Signup" [ref=e56] [cursor=pointer]
+  - contentinfo [ref=e57]:
+    - generic [ref=e62]:
+      - heading "Subscription" [level=2] [ref=e63]
+      - generic [ref=e64]:
+        - textbox "Your email address" [ref=e65]
+        - button "" [ref=e66] [cursor=pointer]:
+          - generic [ref=e67]: 
+        - paragraph [ref=e68]:
+          - text: Get the most recent updates from
+          - text: our site and be updated your self...
+    - paragraph [ref=e72]: Copyright © 2021 All rights reserved
+  - text: 
+  - generic:
+    - insertion:
+      - generic:
+        - iframe
+  - insertion [ref=e73]:
+    - iframe [ref=e76]:
+      - generic [active] [ref=f15e1]:
+        - generic [ref=f15e6]:
+          - generic [ref=f15e7]:
+            - generic "ezadsgloballaunch.com" [ref=f15e8]:
+              - link "Ai production apps - Easy Ads Marketing Global ads" [ref=f15e9] [cursor=pointer]:
+                - /url: https://googleads.g.doubleclick.net/aclk?nis=4&sa=l&ai=Cz_goGqZLabjWH8zJmsMP2Iyv4QP748eLhAHrl7ezshXAjbcBEAEg_bSelQFg5YKAgOAOoAHyiNCVQsgBAagDAcgDwwSqBI0CT9DwpRyHT1sO3DGWCC2S8fhunzAy8qJH1INHhvOIozVpGS-8Wab9t0Jo2xVLdMwd6XhKTPc-9gEVUYKaNDcsIUDWPNkd31lBvbc5y3RPAZhhuu0ueIbHIuMHZlAP8Rd659doLbTGH0e3pI0uYr3dF5NsRqEmIAohz-IbxkKy4nCQ1-2GqI1Bdl8kzBorBVojCzASf_zD0kisa0goTf2GaVrbHRn3ycRwLMcB5oiZyfBpklR2gEsvtvYnPKLskuP_4ZKgriNrRHlUjVQoUW892mYK2szaW9d0JNHsiVPWeeD_hNljX4I_noZw73nH0bNYNKQJo5nHTQZpSIwKwyLmyYRItfgt71dPc1b39BvABP-alvrQBYgF38P89lagBmaAB_LAoPUcqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAfKqbECqAfrpbECqAfqsbECqAeZtbECqAe-t7ECqAf4wrECqAf7wrEC2AcB0ggvCIBhEAEYnwMyCIqCgICAgIAIOg2AQIDAgICAgKiAAqgDSL39wTpYxK6o-ujVkQOxCUZK4HiguCUvgAoBmAsByAsBogwDkAEB2gwQCgoQoNOYz5LVvPclEgIBA6oNAklOyA0B6g0TCNCau_ro1ZEDFcykZgIdWMYrPPANAogOCdgTDYgUB9AVAZgWAcoWAgoA-BYBgBcBshcCGAG6FwI4AbIYCRICpGYYZiIBANAYAcIZAggB&ae=1&ase=2&gclid=EAIaIQobChMIuMuo-ujVkQMVzKRmAh1Yxis8EAEYASAAEgJ8FfD_BwE&num=1&cid=CAQSrAEAwksa0ebd-g0GNOEYS0DhWJNB8GUTmCCpl_0lGBiy2Hds5pEeQykhichSB6ckETtwc_J4WTUbgUv--FRnc1EER5og3rdQaXMlnk6Q68OawPIwYHfbEoHn9LUZOvCsjNJ84_jELSDEb41R8WJ3oqiJF2jj_g6drw1Y-_I26vtpPr51pv1bG76MzCPQjvDCHKR31wzf6-XyZQ-pTLQBsu6WQKu6_dQifhtE04HiGAE&sig=AOD64_3a-Klnfw4tW5xcoLbALqgpUAyyYw&client=ca-pub-1677597403311019&rf=1&nb=0&adurl=https://ezadsgloballaunch.com/easy-ads-marketing/%3Fgad_source%3D5%26gad_campaignid%3D23334953439%26gclid%3DEAIaIQobChMIuMuo-ujVkQMVzKRmAh1Yxis8EAEYASAAEgJ8FfD_BwE
+                - text: Ai production apps - Easy Ads
+                - text: Marketing Global ads
+            - link "Easy Ads Marketing Global ads automatically a ezadsgloballaunch.com" [ref=f15e11] [cursor=pointer]:
+              - /url: https://googleads.g.doubleclick.net/aclk?nis=4&sa=l&ai=Cz_goGqZLabjWH8zJmsMP2Iyv4QP748eLhAHrl7ezshXAjbcBEAEg_bSelQFg5YKAgOAOoAHyiNCVQsgBAagDAcgDwwSqBI0CT9DwpRyHT1sO3DGWCC2S8fhunzAy8qJH1INHhvOIozVpGS-8Wab9t0Jo2xVLdMwd6XhKTPc-9gEVUYKaNDcsIUDWPNkd31lBvbc5y3RPAZhhuu0ueIbHIuMHZlAP8Rd659doLbTGH0e3pI0uYr3dF5NsRqEmIAohz-IbxkKy4nCQ1-2GqI1Bdl8kzBorBVojCzASf_zD0kisa0goTf2GaVrbHRn3ycRwLMcB5oiZyfBpklR2gEsvtvYnPKLskuP_4ZKgriNrRHlUjVQoUW892mYK2szaW9d0JNHsiVPWeeD_hNljX4I_noZw73nH0bNYNKQJo5nHTQZpSIwKwyLmyYRItfgt71dPc1b39BvABP-alvrQBYgF38P89lagBmaAB_LAoPUcqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAfKqbECqAfrpbECqAfqsbECqAeZtbECqAe-t7ECqAf4wrECqAf7wrEC2AcB0ggvCIBhEAEYnwMyCIqCgICAgIAIOg2AQIDAgICAgKiAAqgDSL39wTpYxK6o-ujVkQOxCUZK4HiguCUvgAoBmAsByAsBogwDkAEB2gwQCgoQoNOYz5LVvPclEgIBA6oNAklOyA0B6g0TCNCau_ro1ZEDFcykZgIdWMYrPPANAogOCdgTDYgUB9AVAZgWAcoWAgoA-BYBgBcBshcCGAG6FwI4AbIYCRICpGYYZiIBANAYAcIZAggB&ae=1&ase=2&gclid=EAIaIQobChMIuMuo-ujVkQMVzKRmAh1Yxis8EAEYASAAEgJ8FfD_BwE&num=1&cid=CAQSrAEAwksa0ebd-g0GNOEYS0DhWJNB8GUTmCCpl_0lGBiy2Hds5pEeQykhichSB6ckETtwc_J4WTUbgUv--FRnc1EER5og3rdQaXMlnk6Q68OawPIwYHfbEoHn9LUZOvCsjNJ84_jELSDEb41R8WJ3oqiJF2jj_g6drw1Y-_I26vtpPr51pv1bG76MzCPQjvDCHKR31wzf6-XyZQ-pTLQBsu6WQKu6_dQifhtE04HiGAE&sig=AOD64_3a-Klnfw4tW5xcoLbALqgpUAyyYw&client=ca-pub-1677597403311019&rf=1&nb=7&adurl=https://ezadsgloballaunch.com/easy-ads-marketing/%3Fgad_source%3D5%26gad_campaignid%3D23334953439%26gclid%3DEAIaIQobChMIuMuo-ujVkQMVzKRmAh1Yxis8EAEYASAAEgJ8FfD_BwE
+          - link "OPEN" [ref=f15e14] [cursor=pointer]:
+            - /url: https://googleads.g.doubleclick.net/aclk?nis=4&sa=l&ai=Cz_goGqZLabjWH8zJmsMP2Iyv4QP748eLhAHrl7ezshXAjbcBEAEg_bSelQFg5YKAgOAOoAHyiNCVQsgBAagDAcgDwwSqBI0CT9DwpRyHT1sO3DGWCC2S8fhunzAy8qJH1INHhvOIozVpGS-8Wab9t0Jo2xVLdMwd6XhKTPc-9gEVUYKaNDcsIUDWPNkd31lBvbc5y3RPAZhhuu0ueIbHIuMHZlAP8Rd659doLbTGH0e3pI0uYr3dF5NsRqEmIAohz-IbxkKy4nCQ1-2GqI1Bdl8kzBorBVojCzASf_zD0kisa0goTf2GaVrbHRn3ycRwLMcB5oiZyfBpklR2gEsvtvYnPKLskuP_4ZKgriNrRHlUjVQoUW892mYK2szaW9d0JNHsiVPWeeD_hNljX4I_noZw73nH0bNYNKQJo5nHTQZpSIwKwyLmyYRItfgt71dPc1b39BvABP-alvrQBYgF38P89lagBmaAB_LAoPUcqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAfKqbECqAfrpbECqAfqsbECqAeZtbECqAe-t7ECqAf4wrECqAf7wrEC2AcB0ggvCIBhEAEYnwMyCIqCgICAgIAIOg2AQIDAgICAgKiAAqgDSL39wTpYxK6o-ujVkQOxCUZK4HiguCUvgAoBmAsByAsBogwDkAEB2gwQCgoQoNOYz5LVvPclEgIBA6oNAklOyA0B6g0TCNCau_ro1ZEDFcykZgIdWMYrPPANAogOCdgTDYgUB9AVAZgWAcoWAgoA-BYBgBcBshcCGAG6FwI4AbIYCRICpGYYZiIBANAYAcIZAggB&ae=1&ase=2&gclid=EAIaIQobChMIuMuo-ujVkQMVzKRmAh1Yxis8EAEYASAAEgJ8FfD_BwE&num=1&cid=CAQSrAEAwksa0ebd-g0GNOEYS0DhWJNB8GUTmCCpl_0lGBiy2Hds5pEeQykhichSB6ckETtwc_J4WTUbgUv--FRnc1EER5og3rdQaXMlnk6Q68OawPIwYHfbEoHn9LUZOvCsjNJ84_jELSDEb41R8WJ3oqiJF2jj_g6drw1Y-_I26vtpPr51pv1bG76MzCPQjvDCHKR31wzf6-XyZQ-pTLQBsu6WQKu6_dQifhtE04HiGAE&sig=AOD64_3a-Klnfw4tW5xcoLbALqgpUAyyYw&client=ca-pub-1677597403311019&rf=1&nb=8&adurl=https://ezadsgloballaunch.com/easy-ads-marketing/%3Fgad_source%3D5%26gad_campaignid%3D23334953439%26gclid%3DEAIaIQobChMIuMuo-ujVkQMVzKRmAh1Yxis8EAEYASAAEgJ8FfD_BwE
+            - generic [ref=f15e17]:
+              - generic [ref=f15e18]: OPEN
+              - img [ref=f15e19]
+        - img [ref=f15e24] [cursor=pointer]
+        - button [ref=f15e26] [cursor=pointer]:
+          - img [ref=f15e27]
+        - iframe
+```
